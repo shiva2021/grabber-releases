@@ -8,7 +8,7 @@ Release builds of Grabber for macOS (Apple Silicon).
 
 From version 0.28.0, every Grabber release is:
 
-- **Signed with an Apple Developer ID** (Team ID `QY9943BAB2`), so macOS can tell the app comes from us and has not been changed since it was built.
+- **Signed with an Apple Developer ID** so macOS can tell the app comes from us and has not been changed since it was built.
 - **Notarised by Apple**, which means Apple has scanned that exact build and issued a ticket for it. Grabber opens like any other Mac app you download, with no "Open Anyway" step.
 - **Updated only with builds we signed.** Grabber installs an update only when it carries both our update signature and the same Apple signature.
 
