@@ -6,7 +6,7 @@ Release builds of Grabber for macOS 13 (Ventura) or later, on Apple silicon and 
 
 | Your Mac | Download |
 | --- | --- |
-| Apple silicon (M1 or later) | `Grabber-<version>-arm64.dmg` |
+| Apple silicon (M1 or later) | `Grabber-<version>-apple-silicon.dmg` |
 | Intel | `Grabber-<version>-intel.dmg` |
 
 Not sure which you have? Open the Apple menu and choose About This Mac. "Chip" means Apple silicon; "Processor" means Intel. If Grabber "is not supported on this Mac", you have the other download.
@@ -34,7 +34,7 @@ Versions before 0.28.0 were not signed with a Developer ID. If you have one, ope
 
 ## What is in a release
 
-- `Grabber-<version>-arm64.dmg` and `Grabber-<version>-intel.dmg`: the installers for a new install.
-- `Grabber-darwin-arm64-<version>.zip` and `Grabber-darwin-x64-<version>.zip`, their `.sig` files, `appcast.xml` and `appcast-x64.xml`: used by Grabber's own updater. You do not need to download these.
+- `Grabber-<version>-apple-silicon.dmg` and `Grabber-<version>-intel.dmg`: the installers for a new install.
+- `Grabber-darwin-arm64-<version>.zip` and `Grabber-darwin-x64-<version>.zip`, their `.sig` files, `appcast.xml` and `appcast-intel.xml`: used by Grabber's own updater. You do not need to download these.
 
 Only the latest version keeps its downloads.
