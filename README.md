@@ -24,7 +24,7 @@ Grabber needs Windows 11, or Windows 10 version 1809 or later, on a 64-bit Intel
 1. Download `Grabber-<version>-windows-setup.exe` from the [latest release](https://github.com/shiva2021/grabber-releases/releases/latest) and run it. It installs for your account only and does not ask for an administrator.
 2. If Windows says "Windows protected your PC", choose "More info", then "Run anyway".
 
-A Windows 11 PC with Smart App Control on can block Grabber with no way past. Grabber does not work there yet.
+A Windows 11 PC with Smart App Control on can block Grabber with no way past. Grabber cannot be installed there yet.
 
 ### Check your download
 
